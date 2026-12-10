@@ -1,0 +1,4 @@
+﻿文件,段数,得分,满分,顾客拒绝录音,顾客问是否录音,店员口头告知,脱敏处数,敏感话题段
+examples/car4s_funasr.json,9,75,100,,,否,4,1
+examples/milktea_ok.txt,9,100,100,,,是,2,0
+examples/milktea_refuse.srt,6,10,100,是,是,是,1,0

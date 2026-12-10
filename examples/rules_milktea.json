@@ -1,0 +1,12 @@
+{
+ "name": "茶饮门店点单话术（示例）",
+ "items": [
+  {"id": "greet", "name": "开场问候", "who": "staff", "any": ["欢迎光临", "您好", "你好"], "within_first": 3, "weight": 10},
+  {"id": "notice", "name": "口头告知录音", "who": "staff", "regex": ["(会|将|正在|有|全程)\\s*录音"], "weight": 20,
+   "tip": "开场加一句：本次服务全程录音，仅用于服务质量检查"},
+  {"id": "sugar", "name": "确认甜度/冰量", "who": "staff", "any": ["几分糖", "三分糖", "五分糖", "少冰", "去冰", "常温", "甜度"], "weight": 20},
+  {"id": "upsell", "name": "推荐新品/会员", "who": "staff", "any": ["新品", "会员", "第二杯", "加料", "推荐"], "weight": 20},
+  {"id": "pay", "name": "引导付款", "who": "staff", "any": ["扫码", "付款", "开单"], "weight": 15},
+  {"id": "bye", "name": "结束语", "who": "staff", "any": ["慢走", "拿好", "欢迎再来"], "within_last": 3, "weight": 15}
+ ]
+}

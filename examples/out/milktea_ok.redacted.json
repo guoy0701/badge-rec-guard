@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "spk": "店员",
+  "role": "staff",
+  "start": 0.0,
+  "end": null,
+  "text": "欢迎光临，您好，本次服务全程录音，仅用于服务质量检查。想喝点什么？"
+ },
+ {
+  "i": 1,
+  "spk": "顾客",
+  "role": "customer",
+  "start": 4.0,
+  "end": null,
+  "text": "有什么推荐的吗，不要太甜的。"
+ },
+ {
+  "i": 2,
+  "spk": "店员",
+  "role": "staff",
+  "start": 7.0,
+  "end": null,
+  "text": "这款新品茉莉轻乳茶，三分糖就挺清爽，今天会员价第二杯半价。"
+ },
+ {
+  "i": 3,
+  "spk": "顾客",
+  "role": "customer",
+  "start": 12.0,
+  "end": null,
+  "text": "那来两杯，我不是会员。"
+ },
+ {
+  "i": 4,
+  "spk": "店员",
+  "role": "staff",
+  "start": 14.0,
+  "end": null,
+  "text": "可以现在注册，手机号报一下就行。"
+ },
+ {
+  "i": 5,
+  "spk": "顾客",
+  "role": "customer",
+  "start": 16.0,
+  "end": null,
+  "text": "[手机号]，我叫[姓名]。"
+ },
+ {
+  "i": 6,
+  "spk": "店员",
+  "role": "staff",
+  "start": 21.0,
+  "end": null,
+  "text": "好的，给您开单了，扫码付款。"
+ },
+ {
+  "i": 7,
+  "spk": "顾客",
+  "role": "customer",
+  "start": 25.0,
+  "end": null,
+  "text": "好了。"
+ },
+ {
+  "i": 8,
+  "spk": "店员",
+  "role": "staff",
+  "start": 27.0,
+  "end": null,
+  "text": "稍等两分钟，拿好慢走，欢迎再来。"
+ }
+]
